@@ -1,4 +1,4 @@
-# EcoBank — Akıllı Yeşil Finans & Bankacılık Otomasyonu
+# EcoBank - Akıllı Yeşil Finans & Bankacılık Otomasyonu
 
 Bu proje, katmanlı **Nesne Yönelimli Programlama (OOP)** prensipleri ve modern **Java Swing** arayüz mimarisi kullanılarak geliştirilmiş bir bankacılık ve sürdürülebilir finans yönetim sistemidir.
 
